@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.jade.jadestickers">
+
+    <application
+        android:allowBackup="true"
+        android:label="Jade Stickers"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round">
+
+        <provider
+            android:name=".StickerContentProvider"
+            android:authorities="com.jade.jadestickers.stickers"
+            android:exported="true"
+            android:grantUriPermissions="true" />
+
+    </application>
+</manifest>
